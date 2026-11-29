@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T11:07:45.920Z",
-  "total": 139,
+  "updated": "2026-11-29T11:14:40.387Z",
+  "total": 141,
   "commits": [
     {
       "sha": "16b507c7adcc49afe1eb1ba7c35821475ccc8d74",
@@ -224,13 +224,6 @@
       "msg": "docs(structure): 补充项目理解模板入口",
       "date": "2026-11-12T14:39:03Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/649269142e44d17d467696facc498a9d87af1d02",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "059092b3db026c97aa2c8d1480eeaeb01743af25",
-      "msg": "docs(notes): 新增项目理解模板（时序图/对象表/状态表）",
-      "date": "2026-11-12T14:38:46Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/059092b3db026c97aa2c8d1480eeaeb01743af25",
       "author": "WMWWZS"
     }
   ]
