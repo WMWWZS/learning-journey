@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-30T12:39:20.767Z",
-  "total": 143,
+  "updated": "2026-11-30T15:20:39.299Z",
+  "total": 145,
   "commits": [
+    {
+      "sha": "30871b72e323a0c5d39328bbe81137b91d074b4b",
+      "msg": "notes(qt): 补记 11-28 复习（4 题）并修正星期",
+      "date": "2026-11-30T15:20:25Z",
+      "url": "https://github.com/WMWWZS/learning-journey/commit/30871b72e323a0c5d39328bbe81137b91d074b4b",
+      "author": "WMWWZS"
+    },
     {
       "sha": "16b507c7adcc49afe1eb1ba7c35821475ccc8d74",
       "msg": "notes(qt): 更正 AUTORCC 说明（qt_standard_project_setup 只开 MOC/UIC）",
@@ -210,13 +217,6 @@
       "msg": "fix(actions): 串行化三个工作流并先 rebase 再 push，修复生成任务推送撞车；同步技能进度图",
       "date": "2026-11-12T15:30:49Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/3fd23553cdb09498d062d42d2d27ab67d4b4f86a",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "9210d39962902e2003ccebbcb88ed49ed25685a5",
-      "msg": "Update progress.json",
-      "date": "2026-11-12T15:28:16Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/9210d39962902e2003ccebbcb88ed49ed25685a5",
       "author": "WMWWZS"
     }
   ]
