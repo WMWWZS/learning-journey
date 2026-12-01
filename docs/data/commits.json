@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T15:20:39.299Z",
-  "total": 145,
+  "updated": "2026-12-01T20:08:59.168Z",
+  "total": 147,
   "commits": [
     {
       "sha": "30871b72e323a0c5d39328bbe81137b91d074b4b",
@@ -210,13 +210,6 @@
       "msg": "feat(readme): 贡献蛇加火山特效（熔岩渐变/光晕/火星/熔岩河）并接入每日 Action",
       "date": "2026-11-13T01:10:40Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/9ac476f3fe4eb0a31614700150ac3eed09ae7d04",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "3fd23553cdb09498d062d42d2d27ab67d4b4f86a",
-      "msg": "fix(actions): 串行化三个工作流并先 rebase 再 push，修复生成任务推送撞车；同步技能进度图",
-      "date": "2026-11-12T15:30:49Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/3fd23553cdb09498d062d42d2d27ab67d4b4f86a",
       "author": "WMWWZS"
     }
   ]
