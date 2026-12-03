@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T20:08:59.168Z",
-  "total": 147,
+  "updated": "2026-12-03T01:19:10.301Z",
+  "total": 149,
   "commits": [
     {
       "sha": "30871b72e323a0c5d39328bbe81137b91d074b4b",
@@ -203,13 +203,6 @@
       "msg": "fix(actions): 贡献蛇工作流 push 前 rebase 并重试，避免与数据同步撞车",
       "date": "2026-11-13T01:13:06Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/89f328b2a3e9c3ea9c5e2747081a2eb26ee2bdac",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "9ac476f3fe4eb0a31614700150ac3eed09ae7d04",
-      "msg": "feat(readme): 贡献蛇加火山特效（熔岩渐变/光晕/火星/熔岩河）并接入每日 Action",
-      "date": "2026-11-13T01:10:40Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/9ac476f3fe4eb0a31614700150ac3eed09ae7d04",
       "author": "WMWWZS"
     }
   ]
