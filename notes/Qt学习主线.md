@@ -120,6 +120,8 @@ C++ 基础（类、虚函数、RAII）
   - 亲和性只管事件 / 信号投递，**不管普通函数调用**（直接调用仍在调用者线程）
   - 跨线程信号 Auto → Queued → 槽在接收者线程执行
   - 没有 `exec()` 的线程：Queued 槽、QTimer、deleteLater 都不会执行
+  - 接收线程正在忙（比如跑 3 秒长任务）时：投过去的 Queued 槽 / 事件只能**排队等待**，等它回到事件循环才执行
+  - `QWidget` 只能在主线程创建 / 操作（GUI 对象不能跨线程）
   - 带 parent 的对象不能 `moveToThread`；否则线程白开（活被排回主线程）
 - **对应**：问答 Q7、Q8、Q15、Q16、Q17、Q18 ｜ 实验 `trace03_thread`
 
@@ -165,7 +167,17 @@ C++ 基础（类、虚函数、RAII）
   ```
 - **moc/uic/rcc 去哪看**：构建目录 `<target>_autogen/` 下——`moc_*.cpp` 在 `EWIEGA46WW/` 之类子目录，`ui_*.h` 在 `include/`，`qrc_*.cpp` 在同一个 hash 子目录
 - **发布**：`windeployqt` 复制 DLL / 插件 / 翻译；缺 `platforms/qwindows.dll` 会报“no Qt platform plugin could be initialized”
+- **windeployqt 不复制 exe 本身**：要自己 copy 到 `dist`；用不含 Qt bin 的干净 PATH 能启动才算部署成功
 - **对应**：问答 Q12（首轮空白，待学）
+
+---
+
+## Qt 5 → Qt 6 差异（速查）
+
+- `QVector` 在 Qt 6 里就是 `QList` 的别名（**同一个容器**，不是两个）
+- 高 DPI：Qt 6 **默认开启**缩放；Qt 5 需要 `AA_EnableHighDpiScaling`
+- `QAction` 从 QtWidgets 移到 **QtGui** 模块
+- `QRegExp` 已移除，改用 `QRegularExpression`
 
 ---
 
