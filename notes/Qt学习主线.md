@@ -121,6 +121,8 @@ C++ 基础（类、虚函数、RAII）
   - 跨线程信号 Auto → Queued → 槽在接收者线程执行
   - 没有 `exec()` 的线程：Queued 槽、QTimer、deleteLater 都不会执行
   - 接收线程正在忙（比如跑 3 秒长任务）时：投过去的 Queued 槽 / 事件只能**排队等待**，等它回到事件循环才执行
+  - `moveToThread` 会把对象的**子对象一起迁走**（前提是对象本身没有 parent）
+  - `quit()` 让线程的事件循环退出；`wait()` 回收线程，两者要配合使用
   - `QWidget` 只能在主线程创建 / 操作（GUI 对象不能跨线程）
   - 带 parent 的对象不能 `moveToThread`；否则线程白开（活被排回主线程）
 - **对应**：问答 Q7、Q8、Q15、Q16、Q17、Q18 ｜ 实验 `trace03_thread`
@@ -145,6 +147,7 @@ C++ 基础（类、虚函数、RAII）
 - **一句话**：Model 存数据和规则，View 显示和交互，Delegate 画格子；**View 不轮询，等 Model 通知**。
 - **三个角色**：Model（`rowCount()` / `data()`）、View（`QListView` / `QTableView`）、Delegate（默认 `QStyledItemDelegate`）
 - **数据流**：`View → rowCount() → data(index(row), role) → delegate 画`
+- **索引**：`QModelIndex` = (row, column, parent)；列表模型 column 恒为 0；无效索引用 `QModelIndex()`
 - **三条通知规则**：
   1. 改数据：`emit dataChanged(topLeft, bottomRight, roles)` —— topLeft / bottomRight 是变化范围（两端都包含），列表里同一 index 传两次；roles 是变化的 role 列表（如 `{Qt::DisplayRole}`）
   2. 插入 / 删除行：`beginInsertRows / endInsertRows` 成对，中间改数据
