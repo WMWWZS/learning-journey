@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-05T11:20:28.384Z",
-  "total": 153,
+  "updated": "2026-12-06T07:20:46.158Z",
+  "total": 155,
   "commits": [
+    {
+      "sha": "d3c7dd85a2d68f6c183c9b250b0e26c6b1263a28",
+      "msg": "notes(qt): 主线补充问答复习所需内容（Qt6 差异 / windeployqt / 线程忙 / QWidget）",
+      "date": "2026-12-06T07:19:46Z",
+      "url": "https://github.com/WMWWZS/learning-journey/commit/d3c7dd85a2d68f6c183c9b250b0e26c6b1263a28",
+      "author": "WMWWZS"
+    },
     {
       "sha": "30871b72e323a0c5d39328bbe81137b91d074b4b",
       "msg": "notes(qt): 补记 11-28 复习（4 题）并修正星期",
@@ -189,13 +196,6 @@
       "msg": "commit测试",
       "date": "2026-11-13T01:44:26Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/c51541d69ba595ea6f201ed869b0baf5cfbd7047",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "c9d293d4500425a4533de5ecf8d1d70b93094db6",
-      "msg": "fix(snake): 动画时长按比例缩放（snk 时长随周数变化）",
-      "date": "2026-11-13T01:17:34Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/c9d293d4500425a4533de5ecf8d1d70b93094db6",
       "author": "WMWWZS"
     }
   ]
