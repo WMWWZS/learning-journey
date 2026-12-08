@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T12:23:23.593Z",
-  "total": 161,
+  "updated": "2026-12-08T13:47:49.485Z",
+  "total": 163,
   "commits": [
     {
       "sha": "4cefe1cbd53d2973308d429095f246e2d5bdb1da",
@@ -182,13 +182,6 @@
       "msg": "feat(pages): 换上 Claude 新版火山主页（星座网络 + 全新布局）",
       "date": "2026-11-14T07:35:21Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/f72faeceed704eccd2382d25ed10a55ce2bacc26",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "5f2b2f327c5a1e6aa034125429b996f92559e6f9",
-      "msg": "notes(qt): 归档 Qt 核心机制问答复盘（12+11 题）",
-      "date": "2026-11-14T04:59:03Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/5f2b2f327c5a1e6aa034125429b996f92559e6f9",
       "author": "WMWWZS"
     }
   ]
