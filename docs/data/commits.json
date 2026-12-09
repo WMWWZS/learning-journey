@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T13:47:49.485Z",
-  "total": 163,
+  "updated": "2026-12-09T15:44:22.908Z",
+  "total": 165,
   "commits": [
     {
       "sha": "4cefe1cbd53d2973308d429095f246e2d5bdb1da",
@@ -175,13 +175,6 @@
       "msg": "chore: 忽略 Python 缓存文件",
       "date": "2026-11-14T07:37:13Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/a0f16c9c34f2b294abc5f70289f4b30a38f1b3ad",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "f72faeceed704eccd2382d25ed10a55ce2bacc26",
-      "msg": "feat(pages): 换上 Claude 新版火山主页（星座网络 + 全新布局）",
-      "date": "2026-11-14T07:35:21Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/f72faeceed704eccd2382d25ed10a55ce2bacc26",
       "author": "WMWWZS"
     }
   ]
