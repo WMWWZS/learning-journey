@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T15:44:22.908Z",
-  "total": 165,
+  "updated": "2026-12-10T17:29:13.438Z",
+  "total": 167,
   "commits": [
     {
       "sha": "4cefe1cbd53d2973308d429095f246e2d5bdb1da",
@@ -168,13 +168,6 @@
       "msg": "feat(pages): 首屏去掉竖排文字，左上角改用个人头像",
       "date": "2026-11-14T07:45:07Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/86a13bbc94ad973a82148803ee2c2702470699fc",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "a0f16c9c34f2b294abc5f70289f4b30a38f1b3ad",
-      "msg": "chore: 忽略 Python 缓存文件",
-      "date": "2026-11-14T07:37:13Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/a0f16c9c34f2b294abc5f70289f4b30a38f1b3ad",
       "author": "WMWWZS"
     }
   ]
