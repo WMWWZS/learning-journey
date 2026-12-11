@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T17:29:13.438Z",
-  "total": 167,
+  "updated": "2026-12-11T18:52:24.052Z",
+  "total": 169,
   "commits": [
     {
       "sha": "4cefe1cbd53d2973308d429095f246e2d5bdb1da",
@@ -161,13 +161,6 @@
       "msg": "feat(pages): 移除页面里剩余的名字字样（关于区 alias、页脚）",
       "date": "2026-11-14T07:47:56Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/ea6787db2f4b71c8d7e57c7dcb7fa48382d808cd",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "86a13bbc94ad973a82148803ee2c2702470699fc",
-      "msg": "feat(pages): 首屏去掉竖排文字，左上角改用个人头像",
-      "date": "2026-11-14T07:45:07Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/86a13bbc94ad973a82148803ee2c2702470699fc",
       "author": "WMWWZS"
     }
   ]
