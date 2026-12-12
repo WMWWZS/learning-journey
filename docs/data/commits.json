@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T18:52:24.052Z",
-  "total": 169,
+  "updated": "2026-12-12T17:32:20.006Z",
+  "total": 171,
   "commits": [
     {
       "sha": "4cefe1cbd53d2973308d429095f246e2d5bdb1da",
@@ -154,13 +154,6 @@
       "msg": "chore: 统一去掉文档里的旧名字字样",
       "date": "2026-11-14T07:49:53Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/306510e30dce0c0e1c1ed960a5ff2c6f1d7947aa",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "ea6787db2f4b71c8d7e57c7dcb7fa48382d808cd",
-      "msg": "feat(pages): 移除页面里剩余的名字字样（关于区 alias、页脚）",
-      "date": "2026-11-14T07:47:56Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/ea6787db2f4b71c8d7e57c7dcb7fa48382d808cd",
       "author": "WMWWZS"
     }
   ]
