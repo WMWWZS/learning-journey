@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-13T15:27:43.699Z",
-  "total": 174,
+  "updated": "2026-12-13T15:35:01.228Z",
+  "total": 176,
   "commits": [
+    {
+      "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
+      "msg": "Revert \"feat(pages): 新增 Linux 学习记录页（课程进度 / 每日记录 / 命令速查 / 8 周计划）\"",
+      "date": "2026-12-13T15:34:40Z",
+      "url": "https://github.com/WMWWZS/learning-journey/commit/70d61a25165a4f846e5b2518634b23fe61394c6f",
+      "author": "WMWWZS"
+    },
     {
       "sha": "cb769c7076d4a27fa48e903b46acba77b898b0fe",
       "msg": "feat(pages): 新增 Linux 学习记录页（课程进度 / 每日记录 / 命令速查 / 8 周计划）",
@@ -147,13 +154,6 @@
       "msg": "chore(pages): 7 天计划改为从周日 11.15 开始",
       "date": "2026-11-14T08:01:41Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/8ad84f8c2b6e23dbb7007462cccbfa0fddb928e6",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "96cf979ba75a5250802d8e66ab5ade420dd5db5f",
-      "msg": "feat(pages): 4 周计划改为按需求文档的 7 天计划，同步项目文档",
-      "date": "2026-11-14T07:56:03Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/96cf979ba75a5250802d8e66ab5ade420dd5db5f",
       "author": "WMWWZS"
     }
   ]
