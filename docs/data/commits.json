@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T22:24:50.408Z",
-  "total": 181,
+  "updated": "2026-12-16T13:50:33.128Z",
+  "total": 183,
   "commits": [
     {
       "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
@@ -133,13 +133,6 @@
       "msg": "notes(qt): 补充 Model/View role 与 dataChanged 讲解",
       "date": "2026-11-15T13:18:59Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/6943e01a70503c0d7cdfc7eaedb55872f985d7ea",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "aeea5ea67c2bce984d594125a6249a955c553fd4",
-      "msg": "notes(qt): 归档 Model/View 基础与 Q23 复盘",
-      "date": "2026-11-15T08:16:50Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/aeea5ea67c2bce984d594125a6249a955c553fd4",
       "author": "WMWWZS"
     }
   ]
