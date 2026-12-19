@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T08:59:12.059Z",
-  "total": 187,
+  "updated": "2026-12-19T08:47:26.671Z",
+  "total": 189,
   "commits": [
     {
       "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
@@ -119,13 +119,6 @@
       "msg": "feat(pages): 去掉技能百分比与路线图板块，精简 README 与生成器",
       "date": "2026-11-16T02:58:05Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/243572874aa79c31ebbcc867b74b74ce5e451647",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "04fb03f27b0f174ff046c4042d23dc140c80122f",
-      "msg": "fix(pages): 技能数据回落真实值，编辑器仅 ?edit=1 显示，统一计划文档",
-      "date": "2026-11-15T15:12:44Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/04fb03f27b0f174ff046c4042d23dc140c80122f",
       "author": "WMWWZS"
     }
   ]
