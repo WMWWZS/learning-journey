@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T08:52:50.305Z",
-  "total": 191,
+  "updated": "2026-12-21T09:54:23.189Z",
+  "total": 193,
   "commits": [
     {
       "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
@@ -112,13 +112,6 @@
       "msg": "docs(smart-monitor): 回看模块 4 个 Bug 与修复方案（暂停/倍速/seek/抓拍）",
       "date": "2026-11-16T15:33:45Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/5ac0185a94d770389dcab29abbc517500fe2c400",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "243572874aa79c31ebbcc867b74b74ce5e451647",
-      "msg": "feat(pages): 去掉技能百分比与路线图板块，精简 README 与生成器",
-      "date": "2026-11-16T02:58:05Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/243572874aa79c31ebbcc867b74b74ce5e451647",
       "author": "WMWWZS"
     }
   ]
