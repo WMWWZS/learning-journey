@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T09:42:12.237Z",
-  "total": 195,
+  "updated": "2026-12-23T09:22:37.024Z",
+  "total": 197,
   "commits": [
     {
       "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
@@ -105,13 +105,6 @@
       "msg": "notes(qt): 每日复习记录 2026-11-16（Model/View 4 题）",
       "date": "2026-11-16T15:44:54Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/833c5da2ead8391e036405fb5525e489a7163a62",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "5ac0185a94d770389dcab29abbc517500fe2c400",
-      "msg": "docs(smart-monitor): 回看模块 4 个 Bug 与修复方案（暂停/倍速/seek/抓拍）",
-      "date": "2026-11-16T15:33:45Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/5ac0185a94d770389dcab29abbc517500fe2c400",
       "author": "WMWWZS"
     }
   ]
