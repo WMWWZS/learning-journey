@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T09:38:34.886Z",
-  "total": 199,
+  "updated": "2026-12-25T09:41:17.792Z",
+  "total": 201,
   "commits": [
     {
       "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
@@ -91,13 +91,6 @@
       "msg": "notes(qt): 每日复习记录 2026-11-17（4 题）",
       "date": "2026-11-17T14:41:18Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/450216cfbf25466594d353506c102b98fa00fd44",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "8aa869480b5c2a7078404c8e3519ba650473bd92",
-      "msg": "notes(qt): 新增 Qt 学习主线（把问答复盘串成一条线）",
-      "date": "2026-11-16T15:54:22Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/8aa869480b5c2a7078404c8e3519ba650473bd92",
       "author": "WMWWZS"
     }
   ]
