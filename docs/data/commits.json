@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T09:39:28.804Z",
-  "total": 205,
+  "updated": "2026-12-28T10:37:38.303Z",
+  "total": 207,
   "commits": [
     {
       "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
@@ -77,13 +77,6 @@
       "msg": "notes(qt): 补记 11-18 日复习 + 2026-11-19 日记录（8 题）",
       "date": "2026-11-19T04:20:45Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/b8de001730faa158bab2a36ef6c9310ab4050b03",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "516981dda500cdfbe560e69d2d1e77b71e6d4f64",
-      "msg": "feat(smart-monitor): 同步 Qt20 工程源码（回看模块修复 + 移动侦测骨架）",
-      "date": "2026-11-17T15:40:09Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/516981dda500cdfbe560e69d2d1e77b71e6d4f64",
       "author": "WMWWZS"
     }
   ]
