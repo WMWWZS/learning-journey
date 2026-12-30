@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T10:15:44.440Z",
-  "total": 209,
+  "updated": "2026-12-30T10:06:31.906Z",
+  "total": 211,
   "commits": [
     {
       "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
@@ -70,13 +70,6 @@
       "msg": "notes(qt): 2026-11-20 日记录（4 题）并修正主线措辞",
       "date": "2026-11-20T15:11:27Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/36d906bcdd797e05764ff8a3ff55ed2918d97a38",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "b8de001730faa158bab2a36ef6c9310ab4050b03",
-      "msg": "notes(qt): 补记 11-18 日复习 + 2026-11-19 日记录（8 题）",
-      "date": "2026-11-19T04:20:45Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/b8de001730faa158bab2a36ef6c9310ab4050b03",
       "author": "WMWWZS"
     }
   ]
