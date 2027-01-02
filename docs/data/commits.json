@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T10:28:41.856Z",
-  "total": 215,
+  "updated": "2027-01-02T09:45:55.823Z",
+  "total": 217,
   "commits": [
     {
       "sha": "70d61a25165a4f846e5b2518634b23fe61394c6f",
@@ -63,13 +63,6 @@
       "msg": "notes(qt): 主线补充 Auto 判定反例（QThread::started）",
       "date": "2026-11-20T15:13:53Z",
       "url": "https://github.com/WMWWZS/learning-journey/commit/7a38322aeca84f823090b26920fa45474c6a2a44",
-      "author": "WMWWZS"
-    },
-    {
-      "sha": "36d906bcdd797e05764ff8a3ff55ed2918d97a38",
-      "msg": "notes(qt): 2026-11-20 日记录（4 题）并修正主线措辞",
-      "date": "2026-11-20T15:11:27Z",
-      "url": "https://github.com/WMWWZS/learning-journey/commit/36d906bcdd797e05764ff8a3ff55ed2918d97a38",
       "author": "WMWWZS"
     }
   ]
